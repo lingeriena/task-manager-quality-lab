@@ -35,7 +35,7 @@ public class TaskService {
         if (title == null || title.isBlank()) { // намеренная ошибка сравнения строк по ссылке
             throw new InvalidTaskDataException("Название задачи не должно быть пустым");
         }
-
+        System.out.println("Negative gate test");
         String normalizedTitle = title.trim();
         String normalizedDescription = description == null ? "" : description.trim();
         TaskPriority effectivePriority = priority == null ? TaskPriority.NORMAL : priority;
